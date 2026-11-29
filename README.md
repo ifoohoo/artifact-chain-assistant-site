@@ -22,7 +22,7 @@ python3 -m http.server 8000
 当对应精确版本已在公开源就绪且准备在业务仓库接入制品链时，可固定安装运行时与插件，并先执行只读帮助命令确认入口可用：
 
 ```sh
-npm install --save-dev --save-exact artifact-graph@1.2.4
+npm install --save-dev --save-exact artifact-graph@1.3.0
 codex plugin add artifact-chain-assistant@artifact-skill-set
 npx artifact-graph --help
 ```
